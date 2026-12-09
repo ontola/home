@@ -10,3 +10,10 @@
   position: relative;
   z-index: 0;
 }
+
+body:not([data-theme='dark']) .casePage {
+  --colors-headerText: white;
+  --colors-headerBg: var(--case-color);
+  --colors-nav: transparent;
+  --colors-circlesBg: white;
+}
