@@ -9,8 +9,28 @@ previewImage: "cases/prepnet_network.webp"
 
 <img src="/images/cases/prepnet_network.webp" alt="PrepNet simulation of phones, rooftop nodes and emergency support points relaying messages in Amsterdam" sizes="(max-width: 700px) 100vw, 700px" />
 
-## How the network works
+## How do you reach residents during an outage?
 
-Phones, rooftop nodes and emergency support points relay messages to each other. When a connection drops, messages can take another route. PrepNet is in development and is looking for municipalities to join the pilot planned for 2027.
+Suppose a library opens as an emergency support point during a prolonged power cut. How does the municipality tell residents where to find water, warmth or somewhere to charge a phone? And how does someone at home ask for help if mobile data has gone down? We’re building PrepNet so municipalities and residents have a local way to exchange messages when everyday channels fail.
 
-[Visit PrepNet](https://prepnet.eu/)
+## One network, several ways to deliver a message
+
+PrepNet connects phones, rooftop radio nodes and base stations at places such as libraries and community centres. A base station with backup power can provide local Wi-Fi so residents nearby can connect in their browser. Rooftop nodes can relay messages by radio across the neighbourhood, and nearby phones can pass messages over Bluetooth. If one connection goes down and another route is available, a message can take that route instead.
+
+[Try the network simulation](https://prepnet.eu/#demo) to see how a message travels when you turn off the internet or take a device offline.
+
+## A familiar app for residents
+
+The app combines chats, a noticeboard for the local support point and an offline map. Residents can ask neighbours for help or check whether a support point is open. Municipal notices carry a digital signature that the app can verify offline, so residents can see who sent an update even while disconnected.
+
+## What’s working and what the pilot will test
+
+We’ve tested the messaging software in a simulated network. The browser app already supports chat, the noticeboard, the offline map and signature verification. Phone-to-phone Bluetooth and the software for rooftop nodes are still being tested on hardware.
+
+We’re preparing a pilot for 2027, subject to funding. The plan is to start with a base station at a library that serves as an emergency support point and run an outage exercise with residents. That will show how people find and use the service during an outage. A later phase with rooftop nodes is intended to measure neighbourhood coverage.
+
+[Explore PrepNet and the pilot](https://prepnet.eu/#pilot)
+
+## From the Ontola blog
+
+[Read our article on why we started PrepNet and the technology behind the mesh](/blog/mesh-and-local-first/).
