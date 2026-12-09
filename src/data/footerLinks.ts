@@ -1,5 +1,6 @@
 export const footerProjects = [
-  { href: '/cases/gamenight', label: 'GameNight' },
+  { href: '/cases/gamenight', label: 'Splitscreen Club' },
+  { href: '/cases/prepnet', label: 'PrepNet' },
   { href: '/cases/spaceman', label: 'SpaceMan' },
   { href: '/cases/atomic-place', label: 'atomic.place' },
   { href: '/cases/openbesluitvorming', label: 'OpenBesluitvorming' },
