@@ -12,13 +12,8 @@ export function CasePreview({ slug, data }: MDXItem): ReactElement {
     : `/images/cases/${slug}_preview.png`;
 
   return (
-    <Link
-      href={`/cases/${slug}`}
-      className={styles.caseWrapper}
-      style={{
-        backgroundImage: `url(${image})`,
-      }}
-    >
+    <Link href={`/cases/${slug}`} className={styles.caseWrapper}>
+      <img className={styles.image} src={image} alt="" loading="lazy" />
       <h2 className={styles.title}>{title}</h2>
     </Link>
   );
