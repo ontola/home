@@ -18,9 +18,9 @@ export default function Case({ mdxSource, data, slug }: MDXItem) {
       <Header
         title={data.title}
         floatingImage={
-          data.headerImage
-            ? `/images/${data.headerImage}`
-            : `/images/cases/${slug}_header.png`
+          data.headerImage === false
+            ? undefined
+            : `/images/${data.headerImage ?? `cases/${slug}_header.png`}`
         }
       >
         <p>{data.description}</p>

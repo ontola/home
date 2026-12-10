@@ -1,36 +1,30 @@
 .caseWrapper {
-  background-position: center;
-  background-size: cover;
-  max-width: 20rem;
-  border-radius: 2.5rem;
-  align-items: flex-start;
   display: flex;
   flex-direction: column;
-  text-decoration: none;
-  transition: .2s box-shadow, .2s transform;
-  padding: 1rem;
-  justify-content: flex-end;
+  max-width: 20rem;
   overflow: hidden;
-  aspect-ratio: 1 / 1;
-}
-
-.caseWrapper * {
-  color: white;
-}
-
-.caseWrapper p {
-  margin-bottom: 0;
+  border: 1px solid var(--colors-bg2);
+  border-radius: 1.25rem;
+  background: var(--colors-bg0);
+  text-decoration: none;
+  transition: box-shadow 0.2s, transform 0.2s;
 }
 
 .caseWrapper:hover {
   box-shadow: var(--shadows-button);
-  transform: scale(1.03);
+  transform: translateY(-0.2rem);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
 
 .title {
-  justify-self: flex-end;
-  color: #fff;
-  font-size: 1.8rem;
-  font-weight: bold;
-  text-shadow: 0 0 0.3rem rgb(0 0 0 / 50%);
+  margin: 0;
+  padding: 1rem 1.125rem;
+  font-size: 1.25rem;
+  overflow-wrap: anywhere;
 }
