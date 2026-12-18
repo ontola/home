@@ -18,12 +18,11 @@ See `amplify.yml` file for configuration.
 Since we use I18n, we can't `export` the site.
 Let's hope that changes one day!
 
+Visitor statistics go to Ontola's self-hosted Umami (`stats.ontola.io`), see `src/pages/_app.tsx`. No env vars needed.
+
 Environment variables:
 
 ```ini
-# analytics / tracking
-NEXT_PUBLIC_MATOMO_URL=https://analytics.argu.co/
-NEXT_PUBLIC_MATOMO_SITE_ID=4
 # fixes build issue
 AMPLIFY_NEXTJS_EXPERIMENTAL_TRACE=true
 # helps with building sitemaps
