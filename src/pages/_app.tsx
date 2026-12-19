@@ -1,22 +1,18 @@
-import { useEffect } from 'react';
-
-import { init } from '@socialgouv/matomo-next';
 import { AppProps } from 'next/app';
 import Script from 'next/script';
 import { appWithTranslation } from 'next-i18next/pages';
 import '../styles/globals.css';
 
-const MATOMO_URL = process.env.NEXT_PUBLIC_MATOMO_URL as string;
-const MATOMO_SITE_ID = process.env.NEXT_PUBLIC_MATOMO_SITE_ID as string;
-
 const MyApp = ({ Component, pageProps }: AppProps) => {
-  // https://github.com/SocialGouv/matomo-next
-  useEffect(() => {
-    init({ url: MATOMO_URL, siteId: MATOMO_SITE_ID });
-  }, []);
-
   return (
     <>
+      {/* Umami, cookieless, self-hosted by Ontola (stats.ontola.io) */}
+      <Script
+        defer
+        src="https://stats.ontola.io/script.js"
+        data-website-id="ab2e725b-5351-4f93-8aa8-417344a37d3c"
+        strategy="afterInteractive"
+      />
       <Script
         id="google-tag-manager"
         strategy="afterInteractive"
