@@ -1,47 +1,64 @@
 ---
 title: "SpaceMan"
-description: "Snel schijfruimte vrijmaken, op je computer en je telefoon. Zie waar je ruimte blijft, ruim veilig op en bescherm wat niet weg mag."
+description: "Je hele systeem in één app: schijfruimte, prestaties, opstart-apps en batterijen. Gratis en open source, voor je computer en je telefoon."
 color: "#2B2F6B"
 order: 2
 previewImage: "cases/spaceman_preview.jpg"
 ---
 
-## Waar is mijn schijfruimte gebleven?
+## Je hele systeem in één app
 
-SpaceMan laat zien waar je ruimte blijft, stelt voor wat veilig weg kan en laat je dingen markeren als "niet aankomen".
+SpaceMan begon als een snelle manier om schijfruimte vrij te maken. Inmiddels is het een alles-in-één systeemmonitor en opruimer: je ziet wat je schijf vult, wat je computer traag maakt, wat er meestart bij het inloggen en hoe vol je batterijen zijn. En SpaceMan helpt je het veilig op te lossen.
+
+Het doet het werk van een schijfopruimer, taakbeheer, een opstartmanager en een batterijmonitor, in één gratis app voor macOS, Windows, Linux en Android.
 
 <BigImage image="cases/spaceman_devices.webp" alt="SpaceMan op een laptop, met een treemap van een map, en in de telefoonweergave, met dezelfde map als lijst" />
 
-## Op je computer en je telefoon
+## Schijfruimte
 
-SpaceMan draait op macOS, Windows en Android, vanuit één codebase.
-Op een telefoon krijg je dezelfde app in een weergave voor één hand: een lijst in plaats van een zijbalk, en Verkennen, Opruimen en Niet aankomen als tabs onderin.
-
-## Functies
-
-- **Verkennen**: klik door mappen, de grootste eerst, als lijst of als treemap. Resultaten verschijnen terwijl de scan nog loopt.
+- **Verkennen**: klik door mappen, de grootste eerst, als treemap of als lijst. Resultaten verschijnen terwijl de scan nog loopt.
 - **Opruimen**: voorstellen voor caches, build-output (`node_modules`, Rust `target`, Xcode DerivedData en meer), logbestanden, de prullenbak, oude downloads en hele grote bestanden. Niets staat vooraf aangevinkt.
 - **Niet aankomen**: bescherm elk bestand of elke map. Beschermde items worden nooit voorgesteld en kunnen niet verwijderd worden.
 - **Ongedaan maken**: op de desktop gaan verwijderde items naar de prullenbak.
 
-## Snel, en onthouden
+## Prestaties
 
-De scanner doorloopt de schijf parallel en meet de echte grootte op schijf.
+Welke app veroorzaakte die piek? SpaceMan houdt per app het gebruik van processor, geheugen, GPU, schijf en netwerk bij, tot 24 uur terug, op je eigen apparaat. Wijs een moment aan om alles tegelijk te vergelijken, volg één proces door alle grafieken of sluit een proces dat vastloopt.
+Op macOS kan een live grafiek in de menubalk staan, en op Windows blijft SpaceMan meten vanuit het systeemvak.
+
+<BigImage image="cases/spaceman_performance.webp" alt="Het prestatiescherm van SpaceMan met kleine grafieken voor processor, geheugen, GPU, schijf en netwerk en de drukste processen ernaast" />
+
+## Opstart-apps
+
+Veel apps zetten zichzelf stilletjes bij het inloggen. SpaceMan toont alles wat vanzelf start, wie het maakte en wat het gebruikt, en meet hoeveel het inloggen erdoor vertraagt. Zet je iets uit, dan blijft de app gewoon geïnstalleerd: hij start alleen niet meer vanzelf.
+
+<BigImage image="cases/spaceman_startup.webp" alt="Een lijst met apps die bij het inloggen starten, elk met maker, opstartimpact, processor-, geheugen- en schijfgebruik en een aan/uit-schakelaar" />
+
+## Batterijen
+
+Zie hoe vol je laptop en je accessoires zijn, zoals een muis, toetsenbord of koptelefoon, met het verloop van de afgelopen uren en een schatting van wanneer ze leeg zijn. Beschikbaar op macOS en Android, Windows volgt binnenkort.
+
+## Snel, en privé
+
+De kern in Rust scant de schijf parallel en meet de echte grootte op schijf.
 Een warme scan van 237.000 bestanden duurt ongeveer 0,2 seconden, zo'n vijf keer sneller dan `du`.
 Resultaten worden bewaard, dus bij het opstarten zie je direct de laatste scan, die daarna op de achtergrond ververst.
+Scans, bestandsnamen en procesgeschiedenis verlaten je apparaat nooit.
 
 ## Technologie
 
 SpaceMan is een Flutter-app bovenop een kern in Rust.
-macOS kwam eerst; Windows, Linux, iOS en Android delen dezelfde code.
-De app is volop in ontwikkeling.
+macOS kwam eerst; Windows, Linux en Android delen dezelfde code.
+De app is open source onder de MIT-licentie en volop in ontwikkeling.
 
+- [Website](https://ontola.github.io/spaceman/)
 - [Broncode op GitHub](https://github.com/ontola/spaceman)
 
 ## Download
 
-- [Download voor macOS](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-macOS.dmg): open de `.dmg` en sleep SpaceMan naar Programma's. De app is ondertekend en genotariseerd door Apple, dus hij opent zonder waarschuwing.
+- [Download voor macOS](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-macOS.dmg): open de `.dmg` en sleep SpaceMan naar Programma's. De app is ondertekend en genotariseerd door Apple, dus hij opent zonder waarschuwing. Met Homebrew: `brew install --cask ontola/tap/spaceman`.
 - [Download voor Windows](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Windows-Setup.exe): start het installatieprogramma om SpaceMan voor je account te installeren. Waarschuwt SmartScreen, kies dan *Meer informatie* en daarna *Toch uitvoeren*. Liever geen installatie? Neem de [draagbare versie](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Windows-Portable.zip), pak die uit en start `SpaceMan.exe`.
+- [Download voor Linux](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Linux-x86_64.AppImage): maak de AppImage uitvoerbaar en start hem.
 - [Download voor Android](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Android.apk): open de APK op je telefoon en sta installeren uit deze bron toe.
 
 Alle versies staan op de [releasepagina](https://github.com/ontola/spaceman/releases).

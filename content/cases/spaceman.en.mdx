@@ -1,47 +1,64 @@
 ---
 title: "SpaceMan"
-description: "Free up disk space, fast, on your computer and your phone. See where your space goes, clean up safely, and protect what should never be touched."
+description: "Your whole system in one app: disk space, performance, startup apps and batteries. Free and open source, for your computer and your phone."
 color: "#2B2F6B"
 order: 2
 previewImage: "cases/spaceman_preview.jpg"
 ---
 
-## Where did my disk space go?
+## Your whole system, in one app
 
-SpaceMan shows where your space goes, suggests what can safely be removed and lets you mark things as "do not touch".
+SpaceMan started as a fast way to free up disk space. It has grown into an all-in-one system monitor and cleaner: it shows what fills your drive, what slows your computer down, what starts at login and how full your batteries are, and it helps you fix it safely.
+
+It does the work of a disk cleaner, a task manager, a startup manager and a battery monitor, in one free app that runs on macOS, Windows, Linux and Android.
 
 <BigImage image="cases/spaceman_devices.webp" alt="SpaceMan on a laptop, showing a treemap of a folder, and in its phone layout, showing the same folder as a list" />
 
-## On your computer and your phone
+## Disk space
 
-SpaceMan runs on macOS, Windows and Android, from one codebase.
-On a phone you get the same app in a layout made for one hand: a list instead of a sidebar, and Explore, Clean up and Do not touch as tabs at the bottom.
-
-## Features
-
-- **Explore**: drill down through folders, largest first, as a list or as a treemap. Results appear while the scan is still running.
+- **Explore**: drill down through folders, largest first, as a treemap or a list. Results appear while the scan is still running.
 - **Clean up**: suggestions for caches, build output (`node_modules`, Rust `target`, Xcode DerivedData and more), logs, the Trash, old downloads and very large files. Nothing is ticked for you.
 - **Do not touch**: protect any file or folder. Protected items are never suggested and cannot be removed.
 - **Undo**: on the desktop, removed items go to the Trash.
 
-## Fast, and cached
+## Performance
 
-The scanner walks the disk in parallel and measures the real size on disk.
+Which app caused that spike? SpaceMan records CPU, memory, GPU, disk and network activity per app and keeps up to 24 hours of history on your device. Hover over a moment to compare every resource at once, follow one process across all graphs, or end a process that hangs.
+On macOS a live graph can sit in the menu bar, and on Windows SpaceMan keeps recording from the system tray.
+
+<BigImage image="cases/spaceman_performance.webp" alt="SpaceMan's Performance screen with compact graphs for CPU, memory, GPU, disk and network and the busiest processes beside each one" />
+
+## Startup apps
+
+Many apps quietly add themselves to your login. SpaceMan lists everything that starts by itself, shows who made it and what it uses, and measures how much it slows down logging in. Switch an item off and it stays installed: it just won't start next time.
+
+<BigImage image="cases/spaceman_startup.webp" alt="A list of apps that start at login, each with its publisher, startup impact, CPU, memory and disk use and an on/off switch" />
+
+## Batteries
+
+See the charge of your laptop and its accessories, such as a mouse, keyboard or headphones, with a history of the last hours and an estimate of when each runs out. Available on macOS and Android, with Windows on its way.
+
+## Fast, and private
+
+The Rust core scans the disk in parallel and measures the real size on disk.
 A warm scan of a tree with 237,000 files takes about 0.2 seconds, roughly five times faster than `du`.
 Results are cached, so the last scan shows instantly on startup and refreshes in the background.
+Scans, file names and process history never leave your device.
 
 ## Technology
 
 SpaceMan is a Flutter app on top of a Rust core.
-macOS came first; Windows, Linux, iOS and Android share the same code.
-It is in active development.
+macOS came first; Windows, Linux and Android share the same code.
+It is open source under the MIT license and in active development.
 
+- [Website](https://ontola.github.io/spaceman/)
 - [Source code on GitHub](https://github.com/ontola/spaceman)
 
 ## Download
 
-- [Download for macOS](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-macOS.dmg): open the `.dmg` and drag SpaceMan to Applications. It is signed and notarized by Apple, so it opens without a warning.
+- [Download for macOS](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-macOS.dmg): open the `.dmg` and drag SpaceMan to Applications. It is signed and notarized by Apple, so it opens without a warning. With Homebrew: `brew install --cask ontola/tap/spaceman`.
 - [Download for Windows](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Windows-Setup.exe): run the installer to install SpaceMan for your account. If SmartScreen warns, choose *More info*, then *Run anyway*. Prefer no installer? Take the [portable version](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Windows-Portable.zip), extract it and run `SpaceMan.exe`.
+- [Download for Linux](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Linux-x86_64.AppImage): make the AppImage executable and run it.
 - [Download for Android](https://github.com/ontola/spaceman/releases/latest/download/SpaceMan-Android.apk): open the APK on your phone and allow installing from this source.
 
 All versions are on the [releases page](https://github.com/ontola/spaceman/releases).
